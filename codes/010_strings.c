@@ -22,7 +22,7 @@ int main(){
 
 
 
-    Explaination:
+    Explaination (by AI):
     Why this happened
     scanf stopped early: When you typed bhalu n saurus, scanf("%s", name) only took bhalu.
     It stopped at the first space.
